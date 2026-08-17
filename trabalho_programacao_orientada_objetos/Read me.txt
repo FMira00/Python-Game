@@ -1,0 +1,5 @@
+Este jogo foi criado pelo Filipe Mira, aluno a58826
+Na criação deste jogo encontrei algumas dificuldades, principalmente no tempo de intervalo entre cada inimigo, eu resolvi por a cada 10 inimigos mortos a dificuldade aumenta. O sistema  de pontuação resolvi guarda-lo num ficheiro á parte, para as pontuações não se perderem.
+Resolvi também as pontuações serem guardadas com os nome, para maior personalização. 
+Também tive algumas dificuldades no loop das balas e na animação da explosão (que tive de ir procurar seja na internet quanto no youtube …).
+Gostei imenso de fazer este projeto, acho que aperfeiçoou muito as minhas Skills de programação. Apesar de eu não ter tido muito tempo para investir neste projeto(pelo menos não o que eu gostaria), acho que foi um grande desafio 
